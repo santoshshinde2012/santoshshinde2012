@@ -48,13 +48,13 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 ## What I have been shipping
 
 <!-- AI-SUMMARY:START -->
+- **[kg-neo4j-poc](https://github.com/santoshshinde2012/kg-neo4j-poc)** — State that the workflow has 61 sections _(+5 more)_
+- **[cdc-poc](https://github.com/santoshshinde2012/cdc-poc)** — Remove GitHub Actions workflow; local run.sh is the quality gate _(+5 more)_
+- **[over-ai-engineering](https://github.com/santoshshinde2012/over-ai-engineering)** — Refresh vendor paths and leave acceptance results empty. (#4) _(+5 more)_
+- **[holdmap](https://github.com/santoshshinde2012/holdmap)** — feat(desktop): keep Home on cards and the Agents map on one agent (#141) _(+5 more)_
 - **[nestjs-mindmaps](https://github.com/santoshshinde2012/nestjs-mindmaps)** — Add GitHub Sponsors username to FUNDING.yml _(+2 more)_
-- **[multi-agent-sales-ops-tpch-databricks](https://github.com/santoshshinde2012/multi-agent-sales-ops-tpch-databricks)** — Add GitHub Sponsors username to FUNDING.yml _(+2 more)_
-- **[gold-rule-to-silver](https://github.com/santoshshinde2012/gold-rule-to-silver)** — Refactor shared Silver reporting and add verified result documentation _(+4 more)_
-- **[festive-offer-engine](https://github.com/santoshshinde2012/festive-offer-engine)** — Link the published Databricks system-design article _(+5 more)_
-- **[docusaurus-tailwindcss-v4](https://github.com/santoshshinde2012/docusaurus-tailwindcss-v4)** — Add GitHub Sponsors username to FUNDING.yml _(+2 more)_
 
-<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Nov 23, 2026</sub>
+<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Nov 30, 2026</sub>
 <!-- AI-SUMMARY:END -->
 
 ## Writing
