@@ -62,7 +62,7 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
-- [How We Scoped a Neo4j Knowledge Graph with Keycloak](https://santosh-shinde.medium.com/how-we-scoped-a-neo4j-knowledge-graph-with-keycloak-c7a0309145c3)
+- [How We Scoped a Neo4j Knowledge Graph with Keycloak](https://medium.com/data-science-collective/how-we-scoped-a-neo4j-knowledge-graph-with-keycloak-c7a0309145c3)
 - [How Files Become a Knowledge Graph](https://levelup.gitconnected.com/how-files-become-a-knowledge-graph-4766e2305418)
 - [From Business Documents to Cited Answers with Neo4j](https://medium.com/data-science-collective/from-business-documents-to-cited-answers-with-neo4j-9836b0273ee3)
 - [You May Not Need Kafka to Get Postgres Changes Into Delta](https://blog.dataengineerthings.org/you-may-not-need-kafka-to-get-postgres-changes-into-delta-f451f49b84bc)
