@@ -48,13 +48,11 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 ## What I have been shipping
 
 <!-- AI-SUMMARY:START -->
-- **[kg-neo4j-poc](https://github.com/santoshshinde2012/kg-neo4j-poc)** — State that the workflow has 61 sections _(+5 more)_
-- **[cdc-poc](https://github.com/santoshshinde2012/cdc-poc)** — Remove GitHub Actions workflow; local run.sh is the quality gate _(+5 more)_
-- **[over-ai-engineering](https://github.com/santoshshinde2012/over-ai-engineering)** — Refresh vendor paths and leave acceptance results empty. (#4) _(+5 more)_
-- **[holdmap](https://github.com/santoshshinde2012/holdmap)** — feat(desktop): keep Home on cards and the Agents map on one agent (#141) _(+5 more)_
-- **[nestjs-mindmaps](https://github.com/santoshshinde2012/nestjs-mindmaps)** — Add GitHub Sponsors username to FUNDING.yml _(+2 more)_
+- **[neptune-neo4j-parity-lab](https://github.com/santoshshinde2012/neptune-neo4j-parity-lab)** — Ignore Gremlin Server, gremlinpython and Python minor bumps in Dependabot (#13) _(+5 more)_
+- **[kg-neo4j-poc](https://github.com/santoshshinde2012/kg-neo4j-poc)** — Serve auth-prod Keycloak over HTTPS with a local CA (#159) _(+5 more)_
+- **[ai-ml-ground-truth](https://github.com/santoshshinde2012/ai-ml-ground-truth)** — Refresh primary research and tool guidance across Ground Truth _(+5 more)_
 
-<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Nov 30, 2026</sub>
+<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Dec 07, 2026</sub>
 <!-- AI-SUMMARY:END -->
 
 ## Writing
