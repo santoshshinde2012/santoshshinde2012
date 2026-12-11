@@ -60,6 +60,7 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
+- [Most New AI Ideas Are Old Ideas With New Names](https://levelup.gitconnected.com/most-new-ai-ideas-are-old-ideas-with-new-names-2669e567620a)
 - [What’s Wrong with Data Quality?](https://blog.dataengineerthings.org/whats-wrong-with-data-quality-d0de8edd8610)
 - [Unity Catalog Governance in Practice: Open Standards, Real Limits, and Staying Unlocked](https://blog.dataengineerthings.org/unity-catalog-governance-in-practice-open-standards-real-limits-and-staying-unlocked-61307117af22)
 - [How We Scoped a Neo4j Knowledge Graph with Keycloak](https://levelup.gitconnected.com/how-we-scoped-a-neo4j-knowledge-graph-with-keycloak-c7a0309145c3)
@@ -67,7 +68,6 @@ I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ship
 - [From Business Documents to Cited Answers with Neo4j](https://medium.com/data-science-collective/from-business-documents-to-cited-answers-with-neo4j-9836b0273ee3)
 - [You May Not Need Kafka to Get Postgres Changes Into Delta](https://blog.dataengineerthings.org/you-may-not-need-kafka-to-get-postgres-changes-into-delta-f451f49b84bc)
 - [How I Measure the Quality of an Agent Skill](https://levelup.gitconnected.com/how-i-measure-the-quality-of-an-agent-skill-544581564597)
-- [A Knowledge Graph Is Not a Knowledge Base: How I Navigate One for AI Agents](https://medium.com/ai-that-ships/a-knowledge-graph-is-not-a-knowledge-base-how-i-navigate-one-for-ai-agents-224c1643a3df)
 <!-- BLOG-POST-LIST:END -->
 
 ## Contact
