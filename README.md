@@ -48,11 +48,13 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 ## What I have been shipping
 
 <!-- AI-SUMMARY:START -->
-- **[neptune-neo4j-parity-lab](https://github.com/santoshshinde2012/neptune-neo4j-parity-lab)** — Ignore Gremlin Server, gremlinpython and Python minor bumps in Dependabot (#13) _(+5 more)_
-- **[kg-neo4j-poc](https://github.com/santoshshinde2012/kg-neo4j-poc)** — Serve auth-prod Keycloak over HTTPS with a local CA (#159) _(+5 more)_
-- **[ai-ml-ground-truth](https://github.com/santoshshinde2012/ai-ml-ground-truth)** — Refresh primary research and tool guidance across Ground Truth _(+5 more)_
+- **[voice-isolation-bench-poc](https://github.com/santoshshinde2012/voice-isolation-bench-poc)** — Improve benchmark scoring, reusable workspace widgets and live call workflows (#7) _(+5 more)_
+- **[lakehouse-quality-gates](https://github.com/santoshshinde2012/lakehouse-quality-gates)** — Docs prose: American spelling, no CI claims, no article references in recorded results _(+3 more)_
+- **[festive-offer-engine](https://github.com/santoshshinde2012/festive-offer-engine)** — Scrub local blogs-workspace paths and article names from recorded evidence _(+3 more)_
+- **[retention-radar](https://github.com/santoshshinde2012/retention-radar)** — Remove GitHub Actions workflow, Dependabot config and article mentions _(+1 more)_
+- **[churn-vs-risk-poc](https://github.com/santoshshinde2012/churn-vs-risk-poc)** — Remove the GitHub Actions workflows and point the docs at the local checks _(+2 more)_
 
-<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Dec 07, 2026</sub>
+<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Dec 15, 2026</sub>
 <!-- AI-SUMMARY:END -->
 
 ## Writing
