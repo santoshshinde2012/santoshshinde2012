@@ -62,6 +62,7 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Test an AI Voice Agent Before You Ship It](https://medium.com/data-science-collective/how-to-test-an-ai-voice-agent-before-you-ship-it-dac37addda10)
 - [Four Ontology Anti-Patterns in Data and AI Engineering](https://blog.dataengineerthings.org/four-ontology-anti-patterns-in-data-and-ai-engineering-4f8a9fa0c49e)
 - [When Does Voice Isolation Help an AI Agent?](https://levelup.gitconnected.com/when-does-voice-isolation-help-an-ai-agent-0e4abe7ce775)
 - [How a Voice Agent Turns a Noisy Call Into Feedback](https://medium.com/data-science-collective/how-a-voice-agent-turns-a-noisy-call-into-feedback-fbdad40451c4)
@@ -69,7 +70,6 @@ I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ship
 - [What’s Wrong with Data Quality?](https://blog.dataengineerthings.org/whats-wrong-with-data-quality-d0de8edd8610)
 - [Unity Catalog Governance in Practice: Open Standards, Real Limits, and Staying Unlocked](https://blog.dataengineerthings.org/unity-catalog-governance-in-practice-open-standards-real-limits-and-staying-unlocked-61307117af22)
 - [How We Scoped a Neo4j Knowledge Graph with Keycloak](https://levelup.gitconnected.com/how-we-scoped-a-neo4j-knowledge-graph-with-keycloak-c7a0309145c3)
-- [How Files Become a Knowledge Graph](https://levelup.gitconnected.com/how-files-become-a-knowledge-graph-4766e2305418)
 <!-- BLOG-POST-LIST:END -->
 
 ## Contact
