@@ -48,13 +48,13 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 ## What I have been shipping
 
 <!-- AI-SUMMARY:START -->
+- **[databricks-order-pulse-poc](https://github.com/santoshshinde2012/databricks-order-pulse-poc)** — Document the live Lakebase run, synced table modes and the row/column security rule _(+5 more)_
+- **[feedback-voice-agent](https://github.com/santoshshinde2012/feedback-voice-agent)** — Refine call setup, responsive reporting and accessible feedback across the Studio _(+5 more)_
 - **[voice-isolation-bench-poc](https://github.com/santoshshinde2012/voice-isolation-bench-poc)** — Improve benchmark scoring, reusable workspace widgets and live call workflows (#7) _(+5 more)_
 - **[lakehouse-quality-gates](https://github.com/santoshshinde2012/lakehouse-quality-gates)** — Docs prose: American spelling, no CI claims, no article references in recorded results _(+3 more)_
 - **[festive-offer-engine](https://github.com/santoshshinde2012/festive-offer-engine)** — Scrub local blogs-workspace paths and article names from recorded evidence _(+3 more)_
-- **[retention-radar](https://github.com/santoshshinde2012/retention-radar)** — Remove GitHub Actions workflow, Dependabot config and article mentions _(+1 more)_
-- **[churn-vs-risk-poc](https://github.com/santoshshinde2012/churn-vs-risk-poc)** — Remove the GitHub Actions workflows and point the docs at the local checks _(+2 more)_
 
-<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Dec 15, 2026</sub>
+<sub>Built from my last 21 days of public GitHub activity · [workflow](.github/workflows/ai-summary.yml) · updated Dec 21, 2026</sub>
 <!-- AI-SUMMARY:END -->
 
 ## Writing
