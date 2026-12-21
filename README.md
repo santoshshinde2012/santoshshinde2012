@@ -62,7 +62,7 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
-- [Five Layers of Databricks Architecture Beyond the Basics](https://santosh-shinde.medium.com/databricks-architecture-five-layers-60a556e01f96)
+- [Five Layers of Databricks Architecture Beyond the Basics](https://medium.com/data-science-collective/databricks-architecture-five-layers-60a556e01f96)
 - [Top 10 Data Architectures You Should Know](https://levelup.gitconnected.com/top-10-data-architectures-you-should-know-29898c6b24d9)
 - [Modular vs. Realtime Voice Agents in Six Calls](https://medium.com/ai-that-ships/modular-vs-realtime-voice-agents-in-six-calls-a29d4c851a53)
 - [How to Test an AI Voice Agent Before You Ship It](https://medium.com/ai-that-ships/how-to-test-an-ai-voice-agent-before-you-ship-it-dac37addda10)
