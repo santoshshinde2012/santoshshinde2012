@@ -62,6 +62,7 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
+- [Five Layers of Databricks Architecture Beyond the Basics](https://santosh-shinde.medium.com/databricks-architecture-five-layers-60a556e01f96)
 - [Top 10 Data Architectures You Should Know](https://levelup.gitconnected.com/top-10-data-architectures-you-should-know-29898c6b24d9)
 - [Modular vs. Realtime Voice Agents in Six Calls](https://medium.com/ai-that-ships/modular-vs-realtime-voice-agents-in-six-calls-a29d4c851a53)
 - [How to Test an AI Voice Agent Before You Ship It](https://medium.com/ai-that-ships/how-to-test-an-ai-voice-agent-before-you-ship-it-dac37addda10)
@@ -69,7 +70,6 @@ I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ship
 - [When Does Voice Isolation Help an AI Agent?](https://levelup.gitconnected.com/when-does-voice-isolation-help-an-ai-agent-0e4abe7ce775)
 - [How a Voice Agent Turns a Noisy Call Into Feedback](https://medium.com/data-science-collective/how-a-voice-agent-turns-a-noisy-call-into-feedback-fbdad40451c4)
 - [Most New AI Ideas Are Old Ideas With New Names](https://levelup.gitconnected.com/most-new-ai-ideas-are-old-ideas-with-new-names-2669e567620a)
-- [What’s Wrong with Data Quality?](https://blog.dataengineerthings.org/whats-wrong-with-data-quality-d0de8edd8610)
 <!-- BLOG-POST-LIST:END -->
 
 ## Contact
