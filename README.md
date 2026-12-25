@@ -62,14 +62,14 @@ Each row is a problem, a repo, and a piece of evidence you can open.
 I write at [Medium](https://medium.com/@santosh-shinde) and in the [AI That Ships](https://medium.com/ai-that-ships) publication, and I publish the same weekly short pieces on [Substack](https://santosh0.substack.com/). The list below is filled by a scheduled workflow.
 
 <!-- BLOG-POST-LIST:START -->
-- [Five Databricks Analytics and AI Patterns Beyond the Basics](https://santosh-shinde.medium.com/databricks-analytics-ai-patterns-678f271fd18f)
+- [Why PostgreSQL Stays Valid as Its Engine Changes](https://blog.dataengineerthings.org/why-postgresql-stays-valid-as-its-engine-changes-b7a97d554782)
+- [Five Databricks Analytics and AI Patterns Beyond the Basics](https://medium.com/ai-that-ships/databricks-analytics-ai-patterns-678f271fd18f)
 - [Five Databricks Data Engineering Patterns Beyond the Basics](https://levelup.gitconnected.com/databricks-data-engineering-patterns-d06d4d4b1f91)
 - [Five Layers of Databricks Architecture Beyond the Basics](https://medium.com/data-science-collective/databricks-architecture-five-layers-60a556e01f96)
 - [Top 10 Data Architectures You Should Know](https://levelup.gitconnected.com/top-10-data-architectures-you-should-know-29898c6b24d9)
 - [Modular vs. Realtime Voice Agents in Six Calls](https://medium.com/ai-that-ships/modular-vs-realtime-voice-agents-in-six-calls-a29d4c851a53)
 - [How to Test an AI Voice Agent Before You Ship It](https://medium.com/ai-that-ships/how-to-test-an-ai-voice-agent-before-you-ship-it-dac37addda10)
 - [Four Ontology Anti-Patterns in Data and AI Engineering](https://levelup.gitconnected.com/four-ontology-anti-patterns-in-data-and-ai-engineering-4f8a9fa0c49e)
-- [When Does Voice Isolation Help an AI Agent?](https://levelup.gitconnected.com/when-does-voice-isolation-help-an-ai-agent-0e4abe7ce775)
 <!-- BLOG-POST-LIST:END -->
 
 ## Contact
